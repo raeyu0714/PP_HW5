@@ -1,0 +1,91 @@
+diff --git a/src/ucp/api/ucp.h b/src/ucp/api/ucp.h
+index 28307f5..f03058c 100644
+--- a/src/ucp/api/ucp.h
++++ b/src/ucp/api/ucp.h
+@@ -1972,7 +1972,8 @@ ucs_status_t ucp_config_modify(ucp_config_t *config, const char *name,
+  * @todo Expose ucs_config_print_flags_t
+  *
+  * @param [in]  config        @ref ucp_config_t "Configuration descriptor"
+- *                            to print.
++ *                            to print. May be NULL for UCS_CONFIG_PRINT_TLS
++ *                            alone, which reads only the environment.
+  * @param [in]  stream        Output stream to print the configuration to.
+  * @param [in]  title         Configuration title to print.
+  * @param [in]  print_flags   Flags that control various printing options.
+diff --git a/src/ucp/core/ucp_context.c b/src/ucp/core/ucp_context.c
+index 304a3fa..d70705e 100644
+--- a/src/ucp/core/ucp_context.c
++++ b/src/ucp/core/ucp_context.c
+@@ -754,7 +754,9 @@ void ucp_config_print(const ucp_config_t *config, FILE *stream,
+ {
+     ucs_config_parser_print_opts(stream, title, config, ucp_config_table,
+                                  NULL, UCS_DEFAULT_ENV_PREFIX, print_flags);
+-    ucp_config_print_cached_uct(config, stream, title, print_flags);
++    if (print_flags != UCS_CONFIG_PRINT_TLS) {
++        ucp_config_print_cached_uct(config, stream, title, print_flags);
++    }
+ }
+ 
+ void ucp_apply_uct_config_list(ucp_context_h context, void *config)
+diff --git a/src/ucp/core/ucp_worker.c b/src/ucp/core/ucp_worker.c
+index 5adcee9..01f1695 100644
+--- a/src/ucp/core/ucp_worker.c
++++ b/src/ucp/core/ucp_worker.c
+@@ -1852,7 +1852,11 @@ ucp_worker_print_used_tls(ucp_worker_h worker, ucp_worker_cfg_index_t cfg_index)
+ 
+     ucs_string_buffer_rtrim(&strb, "; ");
+ 
+-    ucs_info("%s", ucs_string_buffer_cstr(&strb));
++    /* Keep both lines together across threads sharing stdout. */
++    flockfile(stdout);
++    ucp_config_print(NULL, stdout, NULL, UCS_CONFIG_PRINT_TLS);
++    puts(ucs_string_buffer_cstr(&strb));
++    funlockfile(stdout);
+ }
+ 
+ static ucs_status_t ucp_worker_init_mpools(ucp_worker_h worker)
+@@ -2100,10 +2104,10 @@ ucs_status_t ucp_worker_get_ep_config(ucp_worker_h worker,
+                                         UCP_FEATURE_AM, UCP_OP_ID_AM_SEND,
+                                         UCP_PROTO_FLAG_AM_SHORT, key->am_lane,
+                                         &ep_config->am_u.max_eager_short);
+-    } else {
+-        ucp_worker_print_used_tls(worker, ep_cfg_index);
+     }
+ 
++    ucp_worker_print_used_tls(worker, ep_cfg_index);
++
+ out:
+     *cfg_index_p = ep_cfg_index;
+     return UCS_OK;
+diff --git a/src/ucs/config/parser.c b/src/ucs/config/parser.c
+index a13d508..fa22fd1 100644
+--- a/src/ucs/config/parser.c
++++ b/src/ucs/config/parser.c
+@@ -1877,9 +1877,11 @@ void ucs_config_parser_print_opts(FILE *stream, const char *title, const void *o
+                                             prefix, &prefix_list);
+     }
+ 
+-    // TODO: PP-HW-UCX
+-    if (flags /*& UCS_CONFIG_PRINT_TLS*/) {
++    if (flags & UCS_CONFIG_PRINT_TLS) {
++        /* Preserve aliases, ordering and exclusions exactly as supplied. */
++        const char *tls = getenv("UCX_TLS");
+ 
++        fprintf(stream, "UCX_TLS=%s\n", (tls == NULL) ? "all" : tls);
+     }
+ 
+     if (flags & UCS_CONFIG_PRINT_HEADER) {
+diff --git a/src/ucs/config/types.h b/src/ucs/config/types.h
+index c300a6b..cf2c72a 100644
+--- a/src/ucs/config/types.h
++++ b/src/ucs/config/types.h
+@@ -90,7 +90,8 @@ typedef enum {
+     UCS_CONFIG_PRINT_HEADER          = UCS_BIT(1),
+     UCS_CONFIG_PRINT_DOC             = UCS_BIT(2),
+     UCS_CONFIG_PRINT_HIDDEN          = UCS_BIT(3),
+-    UCS_CONFIG_PRINT_COMMENT_DEFAULT = UCS_BIT(4)
++    UCS_CONFIG_PRINT_COMMENT_DEFAULT = UCS_BIT(4),
++    UCS_CONFIG_PRINT_TLS             = UCS_BIT(5)
+ } ucs_config_print_flags_t;
+ 
+ 
