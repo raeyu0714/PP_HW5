@@ -3,7 +3,7 @@
 #SBATCH --partition=mixed
 #SBATCH --nodes=2
 #SBATCH --ntasks-per-node=1
-#SBATCH --time=00:15:00
+#SBATCH --time=00:10:00
 set -eo pipefail
 cd "$SLURM_SUBMIT_DIR"
 if ! type module >/dev/null 2>&1; then source /etc/profile; fi
