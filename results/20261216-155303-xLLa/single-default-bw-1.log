@@ -1,0 +1,33 @@
+UCX_TLS=all
+0x613136e58590 self cfg#0 tag(self/memory cma/memory)
+UCX_TLS=all
+0x613136e58590 intra-node cfg#1 tag(sysv/memory cma/memory)
+UCX_TLS=all
+0x5cac15e70560 self cfg#0 tag(self/memory cma/memory)
+UCX_TLS=all
+0x5cac15e70560 intra-node cfg#1 tag(sysv/memory cma/memory)
+# OSU MPI Bandwidth Test v5.3
+# Size      Bandwidth (MB/s)
+1                      25.56
+2                      49.86
+4                     102.98
+8                     203.74
+16                    407.28
+32                    761.23
+64                   1505.04
+128                  2111.77
+256                  3832.46
+512                  7597.80
+1024                12214.74
+2048                19353.08
+4096                27437.83
+8192                26389.68
+16384               17249.27
+32768               23027.86
+65536               28958.17
+131072              32812.93
+262144              35596.38
+524288              19774.82
+1048576             29350.81
+2097152             27693.84
+4194304             26687.34

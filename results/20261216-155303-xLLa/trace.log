@@ -1,0 +1,10 @@
+BEGIN ucp_init
+END ucp_init Success
+BEGIN ucp_worker_create
+END ucp_worker_create Success
+BEGIN ucp_worker_get_address
+END ucp_worker_get_address Success
+BEGIN ucp_ep_create
+UCX_TLS=self
+0x621ac25f1960 self cfg#0 tag(self/memory)
+END ucp_ep_create Success

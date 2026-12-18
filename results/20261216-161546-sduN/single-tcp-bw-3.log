@@ -1,0 +1,33 @@
+UCX_TLS=tcp
+0x60f7162ac9a0 self cfg#0 tag(tcp/enp100s0)
+UCX_TLS=tcp
+0x570717dea970 self cfg#0 tag(tcp/enp100s0)
+UCX_TLS=tcp
+0x60f7162ac9a0 intra-node cfg#1 tag(tcp/enp100s0)
+UCX_TLS=tcp
+0x570717dea970 intra-node cfg#1 tag(tcp/enp100s0)
+# OSU MPI Bandwidth Test v5.3
+# Size      Bandwidth (MB/s)
+1                       0.85
+2                       1.71
+4                       3.39
+8                       6.78
+16                     13.60
+32                     26.99
+64                     53.03
+128                   105.19
+256                   209.33
+512                   341.64
+1024                  649.21
+2048                 1230.48
+4096                 2263.50
+8192                 3979.20
+16384                6648.03
+32768                5592.26
+65536                8057.74
+131072              10679.58
+262144              13097.76
+524288              15350.91
+1048576             16733.68
+2097152             22059.93
+4194304             21818.85

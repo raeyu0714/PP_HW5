@@ -1,0 +1,105 @@
+case,requested,scope,cfg,lanes
+hello,tcp,self,0,tcp/enp100s0
+local,all,self,0,self/memory cma/memory
+local,all,self,0,self/memory cma/memory
+local,all,intra-node,1,sysv/memory cma/memory
+local,all,intra-node,1,sysv/memory cma/memory
+remote,all,self,0,self/memory cma/memory
+remote,all,self,0,self/memory cma/memory
+remote,all,inter-node,1,tcp/enp100s0
+single-default-latency-1,all,self,0,self/memory cma/memory
+single-default-latency-1,all,self,0,self/memory cma/memory
+single-default-latency-1,all,intra-node,1,sysv/memory cma/memory
+single-default-latency-1,all,intra-node,1,sysv/memory cma/memory
+single-default-latency-2,all,self,0,self/memory cma/memory
+single-default-latency-2,all,self,0,self/memory cma/memory
+single-default-latency-2,all,intra-node,1,sysv/memory cma/memory
+single-default-latency-2,all,intra-node,1,sysv/memory cma/memory
+single-default-latency-3,all,self,0,self/memory cma/memory
+single-default-latency-3,all,intra-node,1,sysv/memory cma/memory
+single-default-latency-3,all,self,0,self/memory cma/memory
+single-default-latency-3,all,intra-node,1,sysv/memory cma/memory
+single-default-bw-1,all,self,0,self/memory cma/memory
+single-default-bw-1,all,intra-node,1,sysv/memory cma/memory
+single-default-bw-1,all,self,0,self/memory cma/memory
+single-default-bw-1,all,intra-node,1,sysv/memory cma/memory
+single-default-bw-2,all,self,0,self/memory cma/memory
+single-default-bw-2,all,self,0,self/memory cma/memory
+single-default-bw-2,all,intra-node,1,sysv/memory cma/memory
+single-default-bw-2,all,intra-node,1,sysv/memory cma/memory
+single-default-bw-3,all,self,0,self/memory cma/memory
+single-default-bw-3,all,self,0,self/memory cma/memory
+single-default-bw-3,all,intra-node,1,sysv/memory cma/memory
+single-default-bw-3,all,intra-node,1,sysv/memory cma/memory
+single-tcp-latency-1,tcp,self,0,tcp/enp100s0
+single-tcp-latency-1,tcp,intra-node,1,tcp/enp100s0
+single-tcp-latency-1,tcp,self,0,tcp/enp100s0
+single-tcp-latency-1,tcp,intra-node,1,tcp/enp100s0
+single-tcp-latency-2,tcp,self,0,tcp/enp100s0
+single-tcp-latency-2,tcp,self,0,tcp/enp100s0
+single-tcp-latency-2,tcp,intra-node,1,tcp/enp100s0
+single-tcp-latency-2,tcp,intra-node,1,tcp/enp100s0
+single-tcp-latency-3,tcp,self,0,tcp/enp100s0
+single-tcp-latency-3,tcp,self,0,tcp/enp100s0
+single-tcp-latency-3,tcp,intra-node,1,tcp/enp100s0
+single-tcp-latency-3,tcp,intra-node,1,tcp/enp100s0
+single-tcp-bw-1,tcp,self,0,tcp/enp100s0
+single-tcp-bw-1,tcp,intra-node,1,tcp/enp100s0
+single-tcp-bw-1,tcp,self,0,tcp/enp100s0
+single-tcp-bw-1,tcp,intra-node,1,tcp/enp100s0
+single-tcp-bw-2,tcp,self,0,tcp/enp100s0
+single-tcp-bw-2,tcp,self,0,tcp/enp100s0
+single-tcp-bw-2,tcp,intra-node,1,tcp/enp100s0
+single-tcp-bw-2,tcp,intra-node,1,tcp/enp100s0
+single-tcp-bw-3,tcp,self,0,tcp/enp100s0
+single-tcp-bw-3,tcp,self,0,tcp/enp100s0
+single-tcp-bw-3,tcp,intra-node,1,tcp/enp100s0
+single-tcp-bw-3,tcp,intra-node,1,tcp/enp100s0
+"single-sm,self-latency-1","sm,self",self,0,self/memory cma/memory
+"single-sm,self-latency-1","sm,self",self,0,self/memory cma/memory
+"single-sm,self-latency-1","sm,self",intra-node,1,sysv/memory cma/memory
+"single-sm,self-latency-1","sm,self",intra-node,1,sysv/memory cma/memory
+"single-sm,self-latency-2","sm,self",self,0,self/memory cma/memory
+"single-sm,self-latency-2","sm,self",intra-node,1,sysv/memory cma/memory
+"single-sm,self-latency-2","sm,self",self,0,self/memory cma/memory
+"single-sm,self-latency-2","sm,self",intra-node,1,sysv/memory cma/memory
+"single-sm,self-latency-3","sm,self",self,0,self/memory cma/memory
+"single-sm,self-latency-3","sm,self",self,0,self/memory cma/memory
+"single-sm,self-latency-3","sm,self",intra-node,1,sysv/memory cma/memory
+"single-sm,self-latency-3","sm,self",intra-node,1,sysv/memory cma/memory
+"single-sm,self-bw-1","sm,self",self,0,self/memory cma/memory
+"single-sm,self-bw-1","sm,self",intra-node,1,sysv/memory cma/memory
+"single-sm,self-bw-1","sm,self",self,0,self/memory cma/memory
+"single-sm,self-bw-1","sm,self",intra-node,1,sysv/memory cma/memory
+"single-sm,self-bw-2","sm,self",self,0,self/memory cma/memory
+"single-sm,self-bw-2","sm,self",intra-node,1,sysv/memory cma/memory
+"single-sm,self-bw-2","sm,self",self,0,self/memory cma/memory
+"single-sm,self-bw-2","sm,self",intra-node,1,sysv/memory cma/memory
+"single-sm,self-bw-3","sm,self",self,0,self/memory cma/memory
+"single-sm,self-bw-3","sm,self",self,0,self/memory cma/memory
+"single-sm,self-bw-3","sm,self",intra-node,1,sysv/memory cma/memory
+"single-sm,self-bw-3","sm,self",intra-node,1,sysv/memory cma/memory
+multi-tcp-latency-1,tcp,self,0,tcp/enp100s0
+multi-tcp-latency-1,tcp,self,0,tcp/enp100s0
+multi-tcp-latency-1,tcp,inter-node,1,tcp/enp100s0
+multi-tcp-latency-1,tcp,inter-node,1,tcp/enp100s0
+multi-tcp-latency-2,tcp,self,0,tcp/enp100s0
+multi-tcp-latency-2,tcp,self,0,tcp/enp100s0
+multi-tcp-latency-2,tcp,inter-node,1,tcp/enp100s0
+multi-tcp-latency-2,tcp,inter-node,1,tcp/enp100s0
+multi-tcp-latency-3,tcp,self,0,tcp/enp100s0
+multi-tcp-latency-3,tcp,self,0,tcp/enp100s0
+multi-tcp-latency-3,tcp,inter-node,1,tcp/enp100s0
+multi-tcp-latency-3,tcp,inter-node,1,tcp/enp100s0
+multi-tcp-bw-1,tcp,self,0,tcp/enp100s0
+multi-tcp-bw-1,tcp,self,0,tcp/enp100s0
+multi-tcp-bw-1,tcp,inter-node,1,tcp/enp100s0
+multi-tcp-bw-1,tcp,inter-node,1,tcp/enp100s0
+multi-tcp-bw-2,tcp,self,0,tcp/enp100s0
+multi-tcp-bw-2,tcp,self,0,tcp/enp100s0
+multi-tcp-bw-2,tcp,inter-node,1,tcp/enp100s0
+multi-tcp-bw-2,tcp,inter-node,1,tcp/enp100s0
+multi-tcp-bw-3,tcp,self,0,tcp/enp100s0
+multi-tcp-bw-3,tcp,self,0,tcp/enp100s0
+multi-tcp-bw-3,tcp,inter-node,1,tcp/enp100s0
+multi-tcp-bw-3,tcp,inter-node,1,tcp/enp100s0

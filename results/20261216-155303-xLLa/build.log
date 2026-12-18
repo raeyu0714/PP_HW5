@@ -1,0 +1,544 @@
+Making install in src/ucm
+make[1]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucm'
+Making install in .
+make[2]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucm'
+make[3]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucm'
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/lib'
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucm'
+ /bin/bash ../../libtool   --mode=install /usr/bin/install -c   libucm.la '/srv/nova/home/pp2026/pp26s108/ucx-pp/lib'
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucm/api'
+ /usr/bin/install -c -m 644  ../../../src/ucm/api/ucm.h '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucm/api'
+libtool: install: /usr/bin/install -c .libs/libucm.so.0.0.0 /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/libucm.so.0.0.0
+libtool: install: (cd /srv/nova/home/pp2026/pp26s108/ucx-pp/lib && { ln -s -f libucm.so.0.0.0 libucm.so.0 || { rm -f libucm.so.0 && ln -s libucm.so.0.0.0 libucm.so.0; }; })
+libtool: install: (cd /srv/nova/home/pp2026/pp26s108/ucx-pp/lib && { ln -s -f libucm.so.0.0.0 libucm.so || { rm -f libucm.so && ln -s libucm.so.0.0.0 libucm.so; }; })
+libtool: install: /usr/bin/install -c .libs/libucm.lai /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/libucm.la
+libtool: install: /usr/bin/install -c .libs/libucm.a /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/libucm.a
+libtool: install: chmod 644 /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/libucm.a
+libtool: install: ranlib /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/libucm.a
+libtool: finish: PATH="/srv/nova/home/pp2026/pp26s108/ucx-pp/bin:/srv/nova/projects/courses/pp2026/hw5/bin:/opt/nova/openmpi/5.0.10-ucx/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/sbin" ldconfig -n /srv/nova/home/pp2026/pp26s108/ucx-pp/lib
+----------------------------------------------------------------------
+Libraries have been installed in:
+   /srv/nova/home/pp2026/pp26s108/ucx-pp/lib
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the `-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the `LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the `LD_RUN_PATH' environment variable
+     during linking
+   - use the `-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to `/etc/ld.so.conf'
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+make[3]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucm'
+make[2]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucm'
+Making install in cuda
+make[2]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucm/cuda'
+make[3]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucm/cuda'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucm/cuda'
+make[2]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucm/cuda'
+Making install in rocm
+make[2]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucm/rocm'
+make[3]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucm/rocm'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucm/rocm'
+make[2]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucm/rocm'
+make[1]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucm'
+Making install in src/ucs
+make[1]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucs'
+Making install in vfs/sock
+make[2]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucs/vfs/sock'
+make[3]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucs/vfs/sock'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucs/vfs/sock'
+make[2]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucs/vfs/sock'
+Making install in .
+make[2]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucs'
+make[3]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucs'
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/lib'
+ /bin/bash ../../libtool   --mode=install /usr/bin/install -c   libucs.la '/srv/nova/home/pp2026/pp26s108/ucx-pp/lib'
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs'
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/lib/pkgconfig'
+ /usr/bin/install -c -m 644 ucx-ucs.pc '/srv/nova/home/pp2026/pp26s108/ucx-pp/lib/pkgconfig'
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs/sys/topo/base'
+ /usr/bin/install -c -m 644  ../../../src/ucs/sys/topo/base/topo.h '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs/sys/topo/base'
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs/config'
+libtool: install: warning: relinking `libucs.la'
+libtool: install: (cd /srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucs; /bin/bash /srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/libtool  --silent --tag CC --mode=relink gcc -O3 -g -Wall -Werror -funwind-tables -Wno-missing-field-initializers -Wno-unused-parameter -Wno-unused-label -Wno-long-long -Wno-endif-labels -Wno-sign-compare -Wno-multichar -Wno-deprecated-declarations -Winvalid-pch -Wno-pointer-sign -Werror-implicit-function-declaration -Wno-format-zero-length -Wnested-externs -Wshadow -Werror=declaration-after-statement -ldl -version-info 0:0:0 -o libucs.la -rpath /srv/nova/home/pp2026/pp26s108/ucx-pp/lib algorithm/libucs_la-crc.lo algorithm/libucs_la-qsort_r.lo algorithm/libucs_la-string_distance.lo arch/aarch64/libucs_la-cpu.lo arch/aarch64/libucs_la-global_opts.lo arch/ppc64/libucs_la-timebase.lo arch/ppc64/libucs_la-global_opts.lo arch/x86_64/libucs_la-cpu.lo arch/x86_64/libucs_la-global_opts.lo arch/libucs_la-cpu.lo async/libucs_la-async.lo async/libucs_la-signal.lo async/libucs_la-pipe.lo async/libucs_la-eventfd.lo async/libucs_la-thread.lo config/libucs_la-global_opts.lo config/libucs_la-ucm_opts.lo config/libucs_la-ini.lo config/libucs_la-parser.lo datastruct/libucs_la-arbiter.lo datastruct/libucs_la-array.lo datastruct/libucs_la-callbackq.lo datastruct/libucs_la-frag_list.lo datastruct/libucs_la-mpmc.lo datastruct/libucs_la-mpool.lo datastruct/libucs_la-mpool_set.lo datastruct/libucs_la-pgtable.lo datastruct/libucs_la-ptr_array.lo datastruct/libucs_la-ptr_map.lo datastruct/libucs_la-strided_alloc.lo datastruct/libucs_la-string_buffer.lo datastruct/libucs_la-string_set.lo datastruct/libucs_la-conn_match.lo debug/libucs_la-assert.lo debug/libucs_la-debug.lo debug/libucs_la-log.lo debug/libucs_la-memtrack.lo memory/libucs_la-memory_type.lo memory/libucs_la-memtype_cache.lo memory/libucs_la-numa.lo memory/libucs_la-rcache.lo memory/libucs_la-rcache_vfs.lo profile/libucs_la-profile.lo stats/libucs_la-stats.lo sys/libucs_la-event_set.lo sys/libucs_la-init.lo sys/libucs_la-math.lo sys/libucs_la-module.lo sys/libucs_la-string.lo sys/libucs_la-sys.lo sys/libucs_la-iovec.lo sys/libucs_la-lib.lo sys/libucs_la-sock.lo sys/topo/base/libucs_la-topo.lo sys/libucs_la-stubs.lo sys/libucs_la-uid.lo time/libucs_la-time.lo time/libucs_la-timer_wheel.lo time/libucs_la-timerq.lo type/libucs_la-class.lo type/libucs_la-status.lo type/libucs_la-spinlock.lo type/libucs_la-thread_mode.lo vfs/base/libucs_la-vfs_obj.lo vfs/base/libucs_la-vfs_cb.lo -lm ../../src/ucm/libucm.la -lrt -lrt )
+ /usr/bin/install -c -m 644  ../../../src/ucs/config/global_opts.h ../../../src/ucs/config/ini.h ../../../src/ucs/config/parser.h ../../../src/ucs/config/types.h '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs/config'
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs/profile'
+ /usr/bin/install -c -m 644  ../../../src/ucs/profile/profile_defs.h ../../../src/ucs/profile/profile_off.h ../../../src/ucs/profile/profile_on.h '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs/profile'
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs/debug'
+ /usr/bin/install -c -m 644  ../../../src/ucs/debug/log_def.h ../../../src/ucs/debug/debug.h ../../../src/ucs/debug/memtrack.h '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs/debug'
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs/type'
+ /usr/bin/install -c -m 644  ../../../src/ucs/type/class.h ../../../src/ucs/type/param.h ../../../src/ucs/type/init_once.h ../../../src/ucs/type/spinlock.h ../../../src/ucs/type/status.h ../../../src/ucs/type/thread_mode.h ../../../src/ucs/type/cpu_set.h '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs/type'
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs/async'
+ /usr/bin/install -c -m 644  ../../../src/ucs/async/async_fwd.h '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs/async'
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs/sys'
+ /usr/bin/install -c -m 644  ../../../src/ucs/sys/event_set.h ../../../src/ucs/sys/compiler_def.h ../../../src/ucs/sys/math.h ../../../src/ucs/sys/preprocessor.h ../../../src/ucs/sys/string.h ../../../src/ucs/sys/sock.h ../../../src/ucs/sys/stubs.h ../../../src/ucs/sys/uid.h '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs/sys'
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs/arch/x86_64'
+ /usr/bin/install -c -m 644  ../../../src/ucs/arch/x86_64/bitops.h ../../../src/ucs/arch/x86_64/global_opts.h ../../../src/ucs/arch/x86_64/atomic.h '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs/arch/x86_64'
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs/vfs/base'
+ /usr/bin/install -c -m 644  ../../../src/ucs/vfs/base/vfs_obj.h ../../../src/ucs/vfs/base/vfs_cb.h '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs/vfs/base'
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs/arch/generic'
+ /usr/bin/install -c -m 644  ../../../src/ucs/arch/generic/atomic.h '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs/arch/generic'
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs/memory'
+ /usr/bin/install -c -m 644  ../../../src/ucs/memory/rcache.h ../../../src/ucs/memory/memory_type.h ../../../src/ucs/memory/memtype_cache.h '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs/memory'
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs/arch'
+ /usr/bin/install -c -m 644  ../../../src/ucs/arch/bitops.h ../../../src/ucs/arch/atomic.h ../../../src/ucs/arch/global_opts.h '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs/arch'
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs/arch/ppc64'
+ /usr/bin/install -c -m 644  ../../../src/ucs/arch/ppc64/bitops.h ../../../src/ucs/arch/ppc64/global_opts.h '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs/arch/ppc64'
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs/stats'
+ /usr/bin/install -c -m 644  ../../../src/ucs/stats/stats_fwd.h ../../../src/ucs/stats/libstats.h '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs/stats'
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs/algorithm'
+ /usr/bin/install -c -m 644  ../../../src/ucs/algorithm/crc.h ../../../src/ucs/algorithm/qsort_r.h ../../../src/ucs/algorithm/string_distance.h '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs/algorithm'
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs/arch/aarch64'
+ /usr/bin/install -c -m 644  ../../../src/ucs/arch/aarch64/bitops.h ../../../src/ucs/arch/aarch64/global_opts.h '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs/arch/aarch64'
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs/time'
+ /usr/bin/install -c -m 644  ../../../src/ucs/time/time_def.h '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs/time'
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs/datastruct'
+ /usr/bin/install -c -m 644  ../../../src/ucs/datastruct/array.h ../../../src/ucs/datastruct/array.inl ../../../src/ucs/datastruct/callbackq.h ../../../src/ucs/datastruct/hlist.h ../../../src/ucs/datastruct/khash.h ../../../src/ucs/datastruct/linear_func.h ../../../src/ucs/datastruct/list.h ../../../src/ucs/datastruct/mpool.h ../../../src/ucs/datastruct/mpool_set.h ../../../src/ucs/datastruct/pgtable.h ../../../src/ucs/datastruct/queue_types.h ../../../src/ucs/datastruct/strided_alloc.h ../../../src/ucs/datastruct/string_buffer.h ../../../src/ucs/datastruct/string_set.h '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucs/datastruct'
+libtool: install: /usr/bin/install -c .libs/libucs.so.0.0.0T /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/libucs.so.0.0.0
+libtool: install: (cd /srv/nova/home/pp2026/pp26s108/ucx-pp/lib && { ln -s -f libucs.so.0.0.0 libucs.so.0 || { rm -f libucs.so.0 && ln -s libucs.so.0.0.0 libucs.so.0; }; })
+libtool: install: (cd /srv/nova/home/pp2026/pp26s108/ucx-pp/lib && { ln -s -f libucs.so.0.0.0 libucs.so || { rm -f libucs.so && ln -s libucs.so.0.0.0 libucs.so; }; })
+libtool: install: /usr/bin/install -c .libs/libucs.lai /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/libucs.la
+libtool: install: /usr/bin/install -c .libs/libucs.a /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/libucs.a
+libtool: install: chmod 644 /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/libucs.a
+libtool: install: ranlib /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/libucs.a
+libtool: finish: PATH="/srv/nova/home/pp2026/pp26s108/ucx-pp/bin:/srv/nova/projects/courses/pp2026/hw5/bin:/opt/nova/openmpi/5.0.10-ucx/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/sbin" ldconfig -n /srv/nova/home/pp2026/pp26s108/ucx-pp/lib
+----------------------------------------------------------------------
+Libraries have been installed in:
+   /srv/nova/home/pp2026/pp26s108/ucx-pp/lib
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the `-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the `LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the `LD_RUN_PATH' environment variable
+     during linking
+   - use the `-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to `/etc/ld.so.conf'
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+make[3]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucs'
+make[2]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucs'
+Making install in vfs/fuse
+make[2]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucs/vfs/fuse'
+make[3]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucs/vfs/fuse'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucs/vfs/fuse'
+make[2]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucs/vfs/fuse'
+Making install in signal
+make[2]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucs/signal'
+make[3]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucs/signal'
+make[3]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/lib'
+ /bin/bash ../../../libtool   --mode=install /usr/bin/install -c   libucs_signal.la '/srv/nova/home/pp2026/pp26s108/ucx-pp/lib'
+libtool: install: warning: relinking `libucs_signal.la'
+libtool: install: (cd /srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucs/signal; /bin/bash /srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/libtool  --silent --tag CC --mode=relink gcc -O3 -g -Wall -Werror -funwind-tables -Wno-missing-field-initializers -Wno-unused-parameter -Wno-unused-label -Wno-long-long -Wno-endif-labels -Wno-sign-compare -Wno-multichar -Wno-deprecated-declarations -Winvalid-pch -Wno-pointer-sign -Werror-implicit-function-declaration -Wno-format-zero-length -Wnested-externs -Wshadow -Werror=declaration-after-statement -version-info 0:0:0 -o libucs_signal.la -rpath /srv/nova/home/pp2026/pp26s108/ucx-pp/lib libucs_signal_la-signal.lo ../../../src/ucs/libucs.la -lrt -lrt )
+libtool: install: /usr/bin/install -c .libs/libucs_signal.so.0.0.0T /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/libucs_signal.so.0.0.0
+libtool: install: (cd /srv/nova/home/pp2026/pp26s108/ucx-pp/lib && { ln -s -f libucs_signal.so.0.0.0 libucs_signal.so.0 || { rm -f libucs_signal.so.0 && ln -s libucs_signal.so.0.0.0 libucs_signal.so.0; }; })
+libtool: install: (cd /srv/nova/home/pp2026/pp26s108/ucx-pp/lib && { ln -s -f libucs_signal.so.0.0.0 libucs_signal.so || { rm -f libucs_signal.so && ln -s libucs_signal.so.0.0.0 libucs_signal.so; }; })
+libtool: install: /usr/bin/install -c .libs/libucs_signal.lai /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/libucs_signal.la
+libtool: install: /usr/bin/install -c .libs/libucs_signal.a /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/libucs_signal.a
+libtool: install: chmod 644 /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/libucs_signal.a
+libtool: install: ranlib /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/libucs_signal.a
+libtool: finish: PATH="/srv/nova/home/pp2026/pp26s108/ucx-pp/bin:/srv/nova/projects/courses/pp2026/hw5/bin:/opt/nova/openmpi/5.0.10-ucx/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/sbin" ldconfig -n /srv/nova/home/pp2026/pp26s108/ucx-pp/lib
+----------------------------------------------------------------------
+Libraries have been installed in:
+   /srv/nova/home/pp2026/pp26s108/ucx-pp/lib
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the `-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the `LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the `LD_RUN_PATH' environment variable
+     during linking
+   - use the `-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to `/etc/ld.so.conf'
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+make[3]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucs/signal'
+make[2]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucs/signal'
+make[1]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucs'
+Making install in src/uct
+make[1]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct'
+Making install in .
+make[2]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct'
+make[3]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct'
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/uct'
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/lib'
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/lib/pkgconfig'
+ /bin/bash ../../libtool   --mode=install /usr/bin/install -c   libuct.la '/srv/nova/home/pp2026/pp26s108/ucx-pp/lib'
+ /usr/bin/install -c -m 644 ucx-uct.pc '/srv/nova/home/pp2026/pp26s108/ucx-pp/lib/pkgconfig'
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/uct/api'
+ /usr/bin/install -c -m 644  ../../../src/uct/api/tl.h ../../../src/uct/api/uct_def.h ../../../src/uct/api/uct.h api/version.h '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/uct/api'
+libtool: install: warning: relinking `libuct.la'
+libtool: install: (cd /srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct; /bin/bash /srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/libtool  --silent --tag CC --mode=relink gcc -O3 -g -Wall -Werror -funwind-tables -Wno-missing-field-initializers -Wno-unused-parameter -Wno-unused-label -Wno-long-long -Wno-endif-labels -Wno-sign-compare -Wno-multichar -Wno-deprecated-declarations -Winvalid-pch -Wno-pointer-sign -Werror-implicit-function-declaration -Wno-format-zero-length -Wnested-externs -Wshadow -Werror=declaration-after-statement -ldl -version-info 0:0:0 -o libuct.la -rpath /srv/nova/home/pp2026/pp26s108/ucx-pp/lib base/libuct_la-uct_md.lo base/libuct_la-uct_md_vfs.lo base/libuct_la-uct_mem.lo base/libuct_la-uct_component.lo base/libuct_la-uct_iface.lo base/libuct_la-uct_iface_vfs.lo base/libuct_la-uct_worker.lo base/libuct_la-uct_cm.lo base/libuct_la-uct_vfs_attr.lo sm/base/libuct_la-sm_ep.lo sm/base/libuct_la-sm_md.lo sm/base/libuct_la-sm_iface.lo sm/mm/base/libuct_la-mm_iface.lo sm/mm/base/libuct_la-mm_ep.lo sm/mm/base/libuct_la-mm_md.lo sm/mm/posix/libuct_la-mm_posix.lo sm/mm/sysv/libuct_la-mm_sysv.lo sm/scopy/base/libuct_la-scopy_iface.lo sm/scopy/base/libuct_la-scopy_ep.lo sm/self/libuct_la-self.lo tcp/libuct_la-tcp_ep.lo tcp/libuct_la-tcp_iface.lo tcp/libuct_la-tcp_md.lo tcp/libuct_la-tcp_net.lo tcp/libuct_la-tcp_cm.lo tcp/libuct_la-tcp_base.lo tcp/libuct_la-tcp_sockcm.lo tcp/libuct_la-tcp_listener.lo tcp/libuct_la-tcp_sockcm_ep.lo ../../src/ucs/libucs.la -lrt -lrt )
+libtool: install: /usr/bin/install -c .libs/libuct.so.0.0.0T /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/libuct.so.0.0.0
+libtool: install: (cd /srv/nova/home/pp2026/pp26s108/ucx-pp/lib && { ln -s -f libuct.so.0.0.0 libuct.so.0 || { rm -f libuct.so.0 && ln -s libuct.so.0.0.0 libuct.so.0; }; })
+libtool: install: (cd /srv/nova/home/pp2026/pp26s108/ucx-pp/lib && { ln -s -f libuct.so.0.0.0 libuct.so || { rm -f libuct.so && ln -s libuct.so.0.0.0 libuct.so; }; })
+libtool: install: /usr/bin/install -c .libs/libuct.lai /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/libuct.la
+libtool: install: /usr/bin/install -c .libs/libuct.a /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/libuct.a
+libtool: install: chmod 644 /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/libuct.a
+libtool: install: ranlib /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/libuct.a
+libtool: finish: PATH="/srv/nova/home/pp2026/pp26s108/ucx-pp/bin:/srv/nova/projects/courses/pp2026/hw5/bin:/opt/nova/openmpi/5.0.10-ucx/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/sbin" ldconfig -n /srv/nova/home/pp2026/pp26s108/ucx-pp/lib
+----------------------------------------------------------------------
+Libraries have been installed in:
+   /srv/nova/home/pp2026/pp26s108/ucx-pp/lib
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the `-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the `LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the `LD_RUN_PATH' environment variable
+     during linking
+   - use the `-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to `/etc/ld.so.conf'
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+make[3]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct'
+make[2]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct'
+Making install in cuda
+make[2]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/cuda'
+make[3]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/cuda'
+make[4]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/cuda'
+make[4]: Nothing to be done for 'install-exec-am'.
+make[4]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/cuda'
+make[3]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/cuda'
+make[2]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/cuda'
+Making install in ib
+make[2]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/ib'
+Making install in .
+make[3]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/ib'
+make[4]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/ib'
+make[4]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/lib/pkgconfig'
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/lib/ucx'
+ /bin/bash ../../../libtool   --mode=install /usr/bin/install -c   libuct_ib.la '/srv/nova/home/pp2026/pp26s108/ucx-pp/lib/ucx'
+ /usr/bin/install -c -m 644 ucx-ib.pc '/srv/nova/home/pp2026/pp26s108/ucx-pp/lib/pkgconfig'
+libtool: install: warning: relinking `libuct_ib.la'
+libtool: install: (cd /srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/ib; /bin/bash /srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/libtool  --silent --tag CC --mode=relink gcc -O3 -g -Wall -Werror -funwind-tables -Wno-missing-field-initializers -Wno-unused-parameter -Wno-unused-label -Wno-long-long -Wno-endif-labels -Wno-sign-compare -Wno-multichar -Wno-deprecated-declarations -Winvalid-pch -Wno-pointer-sign -Werror-implicit-function-declaration -Wno-format-zero-length -Wnested-externs -Wshadow -Werror=declaration-after-statement -libverbs -version-info 0:0:0 -lmlx5 -o libuct_ib.la -rpath /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/ucx base/libuct_ib_la-ib_device.lo base/libuct_ib_la-ib_iface.lo base/libuct_ib_la-ib_log.lo base/libuct_ib_la-ib_md.lo mlx5/libuct_ib_la-ib_mlx5_log.lo mlx5/libuct_ib_la-ib_mlx5.lo mlx5/dv/libuct_ib_la-ib_mlx5_dv.lo mlx5/dv/libuct_ib_la-ib_mlx5dv_md.lo rc/base/libuct_ib_la-rc_ep.lo rc/base/libuct_ib_la-rc_iface.lo rc/verbs/libuct_ib_la-rc_verbs_ep.lo rc/verbs/libuct_ib_la-rc_verbs_iface.lo rc/accel/libuct_ib_la-rc_mlx5_ep.lo rc/accel/libuct_ib_la-rc_mlx5_iface.lo rc/accel/libuct_ib_la-rc_mlx5_common.lo rc/accel/libuct_ib_la-rc_mlx5_devx.lo dc/libuct_ib_la-dc_mlx5_ep.lo dc/libuct_ib_la-dc_mlx5.lo dc/libuct_ib_la-dc_mlx5_devx.lo ud/base/libuct_ib_la-ud_iface_common.lo ud/base/libuct_ib_la-ud_iface.lo ud/base/libuct_ib_la-ud_ep.lo ud/base/libuct_ib_la-ud_log.lo ud/verbs/libuct_ib_la-ud_verbs.lo ud/accel/libuct_ib_la-ud_mlx5_common.lo ud/accel/libuct_ib_la-ud_mlx5.lo ../../../src/ucs/libucs.la ../../../src/uct/libuct.la -lrt -lrt )
+libtool: install: /usr/bin/install -c .libs/libuct_ib.so.0.0.0T /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/ucx/libuct_ib.so.0.0.0
+libtool: install: (cd /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/ucx && { ln -s -f libuct_ib.so.0.0.0 libuct_ib.so.0 || { rm -f libuct_ib.so.0 && ln -s libuct_ib.so.0.0.0 libuct_ib.so.0; }; })
+libtool: install: (cd /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/ucx && { ln -s -f libuct_ib.so.0.0.0 libuct_ib.so || { rm -f libuct_ib.so && ln -s libuct_ib.so.0.0.0 libuct_ib.so; }; })
+libtool: install: /usr/bin/install -c .libs/libuct_ib.lai /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/ucx/libuct_ib.la
+libtool: install: /usr/bin/install -c .libs/libuct_ib.a /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/ucx/libuct_ib.a
+libtool: install: chmod 644 /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/ucx/libuct_ib.a
+libtool: install: ranlib /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/ucx/libuct_ib.a
+libtool: finish: PATH="/srv/nova/home/pp2026/pp26s108/ucx-pp/bin:/srv/nova/projects/courses/pp2026/hw5/bin:/opt/nova/openmpi/5.0.10-ucx/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/sbin" ldconfig -n /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/ucx
+----------------------------------------------------------------------
+Libraries have been installed in:
+   /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/ucx
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the `-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the `LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the `LD_RUN_PATH' environment variable
+     during linking
+   - use the `-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to `/etc/ld.so.conf'
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+make[4]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/ib'
+make[3]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/ib'
+Making install in rdmacm
+make[3]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/ib/rdmacm'
+make[4]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/ib/rdmacm'
+make[4]: Nothing to be done for 'install-exec-am'.
+make[4]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/ib/rdmacm'
+make[3]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/ib/rdmacm'
+make[2]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/ib'
+Making install in rocm
+make[2]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/rocm'
+make[3]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/rocm'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/rocm'
+make[2]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/rocm'
+Making install in sm
+make[2]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/sm'
+Making install in scopy
+make[3]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/sm/scopy'
+Making install in cma
+make[4]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/sm/scopy/cma'
+make[5]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/sm/scopy/cma'
+make[5]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/lib/ucx'
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/lib/pkgconfig'
+ /bin/bash ../../../../../libtool   --mode=install /usr/bin/install -c   libuct_cma.la '/srv/nova/home/pp2026/pp26s108/ucx-pp/lib/ucx'
+ /usr/bin/install -c -m 644 ucx-cma.pc '/srv/nova/home/pp2026/pp26s108/ucx-pp/lib/pkgconfig'
+libtool: install: warning: relinking `libuct_cma.la'
+libtool: install: (cd /srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/sm/scopy/cma; /bin/bash /srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/libtool  --silent --tag CC --mode=relink gcc -O3 -g -Wall -Werror -funwind-tables -Wno-missing-field-initializers -Wno-unused-parameter -Wno-unused-label -Wno-long-long -Wno-endif-labels -Wno-sign-compare -Wno-multichar -Wno-deprecated-declarations -Winvalid-pch -Wno-pointer-sign -Werror-implicit-function-declaration -Wno-format-zero-length -Wnested-externs -Wshadow -Werror=declaration-after-statement -version-info 0:0:0 -o libuct_cma.la -rpath /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/ucx libuct_cma_la-cma_iface.lo libuct_cma_la-cma_ep.lo libuct_cma_la-cma_md.lo ../../../../../src/ucs/libucs.la ../../../../../src/uct/libuct.la -lrt -lrt )
+libtool: install: /usr/bin/install -c .libs/libuct_cma.so.0.0.0T /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/ucx/libuct_cma.so.0.0.0
+libtool: install: (cd /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/ucx && { ln -s -f libuct_cma.so.0.0.0 libuct_cma.so.0 || { rm -f libuct_cma.so.0 && ln -s libuct_cma.so.0.0.0 libuct_cma.so.0; }; })
+libtool: install: (cd /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/ucx && { ln -s -f libuct_cma.so.0.0.0 libuct_cma.so || { rm -f libuct_cma.so && ln -s libuct_cma.so.0.0.0 libuct_cma.so; }; })
+libtool: install: /usr/bin/install -c .libs/libuct_cma.lai /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/ucx/libuct_cma.la
+libtool: install: /usr/bin/install -c .libs/libuct_cma.a /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/ucx/libuct_cma.a
+libtool: install: chmod 644 /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/ucx/libuct_cma.a
+libtool: install: ranlib /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/ucx/libuct_cma.a
+libtool: finish: PATH="/srv/nova/home/pp2026/pp26s108/ucx-pp/bin:/srv/nova/projects/courses/pp2026/hw5/bin:/opt/nova/openmpi/5.0.10-ucx/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/sbin" ldconfig -n /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/ucx
+----------------------------------------------------------------------
+Libraries have been installed in:
+   /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/ucx
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the `-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the `LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the `LD_RUN_PATH' environment variable
+     during linking
+   - use the `-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to `/etc/ld.so.conf'
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+make[5]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/sm/scopy/cma'
+make[4]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/sm/scopy/cma'
+Making install in knem
+make[4]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/sm/scopy/knem'
+make[5]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/sm/scopy/knem'
+make[5]: Nothing to be done for 'install-exec-am'.
+make[5]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/sm/scopy/knem'
+make[4]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/sm/scopy/knem'
+make[4]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/sm/scopy'
+make[5]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/sm/scopy'
+make[5]: Nothing to be done for 'install-exec-am'.
+make[5]: Nothing to be done for 'install-data-am'.
+make[5]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/sm/scopy'
+make[4]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/sm/scopy'
+make[3]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/sm/scopy'
+Making install in mm
+make[3]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/sm/mm'
+Making install in xpmem
+make[4]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/sm/mm/xpmem'
+make[5]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/sm/mm/xpmem'
+make[5]: Nothing to be done for 'install-exec-am'.
+make[5]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/sm/mm/xpmem'
+make[4]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/sm/mm/xpmem'
+make[4]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/sm/mm'
+make[5]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/sm/mm'
+make[5]: Nothing to be done for 'install-exec-am'.
+make[5]: Nothing to be done for 'install-data-am'.
+make[5]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/sm/mm'
+make[4]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/sm/mm'
+make[3]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/sm/mm'
+make[3]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/sm'
+make[4]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/sm'
+make[4]: Nothing to be done for 'install-exec-am'.
+make[4]: Nothing to be done for 'install-data-am'.
+make[4]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/sm'
+make[3]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/sm'
+make[2]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/sm'
+Making install in ugni
+make[2]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/ugni'
+make[3]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/ugni'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/ugni'
+make[2]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct/ugni'
+make[1]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/uct'
+Making install in src/ucp
+make[1]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucp'
+make[2]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucp'
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/lib'
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucp'
+ /bin/bash ../../libtool   --mode=install /usr/bin/install -c   libucp.la '/srv/nova/home/pp2026/pp26s108/ucx-pp/lib'
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucp/api'
+ /usr/bin/install -c -m 644  ../../../src/ucp/api/ucp_compat.h ../../../src/ucp/api/ucp_def.h api/ucp_version.h ../../../src/ucp/api/ucp.h '/srv/nova/home/pp2026/pp26s108/ucx-pp/include/ucp/api'
+libtool: install: warning: relinking `libucp.la'
+libtool: install: (cd /srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucp; /bin/bash /srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/libtool  --silent --tag CC --mode=relink gcc -O3 -g -Wall -Werror -funwind-tables -Wno-missing-field-initializers -Wno-unused-parameter -Wno-unused-label -Wno-long-long -Wno-endif-labels -Wno-sign-compare -Wno-multichar -Wno-deprecated-declarations -Winvalid-pch -Wno-pointer-sign -Werror-implicit-function-declaration -Wno-format-zero-length -Wnested-externs -Wshadow -Werror=declaration-after-statement -ldl -version-info 0:0:0 -o libucp.la -rpath /srv/nova/home/pp2026/pp26s108/ucx-pp/lib am/libucp_la-eager_single.lo am/libucp_la-eager_multi.lo am/libucp_la-rndv.lo core/libucp_la-ucp_context.lo core/libucp_la-ucp_am.lo core/libucp_la-ucp_ep.lo core/libucp_la-ucp_ep_vfs.lo core/libucp_la-ucp_listener.lo core/libucp_la-ucp_mm.lo core/libucp_la-ucp_proxy_ep.lo core/libucp_la-ucp_request.lo core/libucp_la-ucp_rkey.lo core/libucp_la-ucp_version.lo core/libucp_la-ucp_vfs.lo core/libucp_la-ucp_worker.lo dt/libucp_la-datatype_iter.lo dt/libucp_la-dt_contig.lo dt/libucp_la-dt_iov.lo dt/libucp_la-dt_generic.lo dt/libucp_la-dt.lo proto/libucp_la-lane_type.lo proto/libucp_la-proto_am.lo proto/libucp_la-proto_init.lo proto/libucp_la-proto_common.lo proto/libucp_la-proto_debug.lo proto/libucp_la-proto_reconfig.lo proto/libucp_la-proto_multi.lo proto/libucp_la-proto_select.lo proto/libucp_la-proto_single.lo proto/libucp_la-proto.lo rma/libucp_la-amo_basic.lo rma/libucp_la-amo_offload.lo rma/libucp_la-amo_send.lo rma/libucp_la-amo_sw.lo rma/libucp_la-get_am.lo rma/libucp_la-get_offload.lo rma/libucp_la-put_am.lo rma/libucp_la-put_offload.lo rma/libucp_la-rma_basic.lo rma/libucp_la-rma_send.lo rma/libucp_la-rma_sw.lo rma/libucp_la-flush.lo rndv/libucp_la-proto_rndv.lo rndv/libucp_la-rndv_am.lo rndv/libucp_la-rndv_get.lo rndv/libucp_la-rndv_ppln.lo rndv/libucp_la-rndv_put.lo rndv/libucp_la-rndv_rtr.lo rndv/libucp_la-rndv_ats.lo rndv/libucp_la-rndv_rkey_ptr.lo rndv/libucp_la-rndv.lo stream/libucp_la-stream_recv.lo stream/libucp_la-stream_send.lo tag/libucp_la-eager_multi.lo tag/libucp_la-eager_rcv.lo tag/libucp_la-eager_snd.lo tag/libucp_la-eager_single.lo tag/libucp_la-probe.lo tag/libucp_la-tag_rndv.lo tag/libucp_la-tag_match.lo tag/libucp_la-tag_recv.lo tag/libucp_la-tag_send.lo tag/libucp_la-offload.lo tag/offload/libucp_la-eager.lo wireup/libucp_la-address.lo wireup/libucp_la-ep_match.lo wireup/libucp_la-select.lo wireup/libucp_la-wireup_ep.lo wireup/libucp_la-wireup.lo wireup/libucp_la-wireup_cm.lo ../ucs/libucs.la ../uct/libuct.la -lrt -lrt )
+libtool: install: /usr/bin/install -c .libs/libucp.so.0.0.0T /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/libucp.so.0.0.0
+libtool: install: (cd /srv/nova/home/pp2026/pp26s108/ucx-pp/lib && { ln -s -f libucp.so.0.0.0 libucp.so.0 || { rm -f libucp.so.0 && ln -s libucp.so.0.0.0 libucp.so.0; }; })
+libtool: install: (cd /srv/nova/home/pp2026/pp26s108/ucx-pp/lib && { ln -s -f libucp.so.0.0.0 libucp.so || { rm -f libucp.so && ln -s libucp.so.0.0.0 libucp.so; }; })
+libtool: install: /usr/bin/install -c .libs/libucp.lai /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/libucp.la
+libtool: install: /usr/bin/install -c .libs/libucp.a /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/libucp.a
+libtool: install: chmod 644 /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/libucp.a
+libtool: install: ranlib /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/libucp.a
+libtool: finish: PATH="/srv/nova/home/pp2026/pp26s108/ucx-pp/bin:/srv/nova/projects/courses/pp2026/hw5/bin:/opt/nova/openmpi/5.0.10-ucx/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/sbin" ldconfig -n /srv/nova/home/pp2026/pp26s108/ucx-pp/lib
+----------------------------------------------------------------------
+Libraries have been installed in:
+   /srv/nova/home/pp2026/pp26s108/ucx-pp/lib
+
+If you ever happen to want to link against installed libraries
+in a given directory, LIBDIR, you must either use libtool, and
+specify the full pathname of the library, or use the `-LLIBDIR'
+flag during linking and do at least one of the following:
+   - add LIBDIR to the `LD_LIBRARY_PATH' environment variable
+     during execution
+   - add LIBDIR to the `LD_RUN_PATH' environment variable
+     during linking
+   - use the `-Wl,-rpath -Wl,LIBDIR' linker flag
+   - have your system administrator add LIBDIR to `/etc/ld.so.conf'
+
+See any operating system documentation about shared libraries for
+more information, such as the ld(1) and ld.so(8) manual pages.
+----------------------------------------------------------------------
+make[2]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucp'
+make[1]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/ucp'
+Making install in src/tools/vfs
+make[1]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/tools/vfs'
+make[2]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/tools/vfs'
+make[2]: Nothing to be done for 'install-data-am'.
+make[2]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/tools/vfs'
+make[1]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/tools/vfs'
+Making install in src/tools/info
+make[1]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/tools/info'
+/usr/bin/make  install-am
+make[2]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/tools/info'
+make[3]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/tools/info'
+make[3]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/bin'
+  /bin/bash ../../../libtool   --mode=install /usr/bin/install -c ucx_info '/srv/nova/home/pp2026/pp26s108/ucx-pp/bin'
+libtool: install: /usr/bin/install -c .libs/ucx_info /srv/nova/home/pp2026/pp26s108/ucx-pp/bin/ucx_info
+make[3]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/tools/info'
+make[2]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/tools/info'
+make[1]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/tools/info'
+Making install in src/tools/perf
+make[1]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/tools/perf'
+Making install in cuda
+make[2]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/tools/perf/cuda'
+make[3]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/tools/perf/cuda'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/tools/perf/cuda'
+make[2]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/tools/perf/cuda'
+Making install in rocm
+make[2]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/tools/perf/rocm'
+make[3]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/tools/perf/rocm'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/tools/perf/rocm'
+make[2]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/tools/perf/rocm'
+Making install in lib
+make[2]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/tools/perf/lib'
+make[3]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/tools/perf/lib'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/tools/perf/lib'
+make[2]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/tools/perf/lib'
+make[2]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/tools/perf'
+make[3]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/tools/perf'
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/share/ucx/perftest'
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/bin'
+  /bin/bash ../../../libtool   --mode=install /usr/bin/install -c ucx_perftest '/srv/nova/home/pp2026/pp26s108/ucx-pp/bin'
+ /usr/bin/install -c -m 644 ../../../../contrib/ucx_perftest_config/msg_pow2 ../../../../contrib/ucx_perftest_config/msg_pow2_large ../../../../contrib/ucx_perftest_config/README ../../../../contrib/ucx_perftest_config/test_types_uct ../../../../contrib/ucx_perftest_config/test_types_ucp ../../../../contrib/ucx_perftest_config/transports '/srv/nova/home/pp2026/pp26s108/ucx-pp/share/ucx/perftest'
+libtool: install: /usr/bin/install -c .libs/ucx_perftest /srv/nova/home/pp2026/pp26s108/ucx-pp/bin/ucx_perftest
+make[3]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/tools/perf'
+make[2]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/tools/perf'
+make[1]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/tools/perf'
+Making install in src/tools/profile
+make[1]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/tools/profile'
+make[2]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/tools/profile'
+make[2]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/bin'
+  /bin/bash ../../../libtool   --mode=install /usr/bin/install -c ucx_read_profile '/srv/nova/home/pp2026/pp26s108/ucx-pp/bin'
+libtool: install: /usr/bin/install -c ucx_read_profile /srv/nova/home/pp2026/pp26s108/ucx-pp/bin/ucx_read_profile
+make[2]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/tools/profile'
+make[1]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/src/tools/profile'
+Making install in bindings/go
+make[1]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/bindings/go'
+make[2]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/bindings/go'
+/usr/bin/make  install-exec-hook
+make[2]: Nothing to be done for 'install-data-am'.
+make[3]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/bindings/go'
+make[3]: Nothing to be done for 'install-exec-hook'.
+make[3]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/bindings/go'
+make[2]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/bindings/go'
+make[1]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/bindings/go'
+Making install in bindings/java
+make[1]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/bindings/java'
+Making install in src/main/native
+make[2]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/bindings/java/src/main/native'
+/usr/bin/make  install-am
+make[3]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/bindings/java/src/main/native'
+make[4]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/bindings/java/src/main/native'
+make[4]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/bindings/java/src/main/native'
+make[3]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/bindings/java/src/main/native'
+make[2]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/bindings/java/src/main/native'
+make[2]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/bindings/java'
+make[3]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/bindings/java'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/bindings/java'
+make[2]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/bindings/java'
+make[1]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/bindings/java'
+Making install in test/apps
+make[1]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/test/apps'
+Making install in profiling
+make[2]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/test/apps/profiling'
+make[3]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/test/apps/profiling'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/test/apps/profiling'
+make[2]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/test/apps/profiling'
+Making install in iodemo
+make[2]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/test/apps/iodemo'
+make[3]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/test/apps/iodemo'
+make[3]: Nothing to be done for 'install-data-am'.
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/bin'
+  /bin/bash ../../../libtool   --mode=install /usr/bin/install -c io_demo '/srv/nova/home/pp2026/pp26s108/ucx-pp/bin'
+libtool: install: /usr/bin/install -c .libs/io_demo /srv/nova/home/pp2026/pp26s108/ucx-pp/bin/io_demo
+make[3]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/test/apps/iodemo'
+make[2]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/test/apps/iodemo'
+Making install in sockaddr
+make[2]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/test/apps/sockaddr'
+make[3]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/test/apps/sockaddr'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/test/apps/sockaddr'
+make[2]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/test/apps/sockaddr'
+make[2]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/test/apps'
+make[3]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/test/apps'
+make[3]: Nothing to be done for 'install-exec-am'.
+make[3]: Nothing to be done for 'install-data-am'.
+make[3]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/test/apps'
+make[2]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/test/apps'
+make[1]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/test/apps'
+Making install in examples
+make[1]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/examples'
+make[2]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/examples'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/share/ucx/examples'
+ /usr/bin/install -c -m 644 ../../examples/hello_world_util.h ../../examples/ucp_hello_world.c ../../examples/uct_hello_world.c ../../examples/ucp_client_server.c ../../examples/ucp_util.h '/srv/nova/home/pp2026/pp26s108/ucx-pp/share/ucx/examples'
+make[2]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/examples'
+make[1]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/examples'
+Making install in cmake
+make[1]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/cmake'
+make[2]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/cmake'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/lib/cmake/ucx'
+ /usr/bin/install -c -m 644 ucx-targets.cmake ucx-config.cmake ucx-config-version.cmake '/srv/nova/home/pp2026/pp26s108/ucx-pp/lib/cmake/ucx'
+make[2]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/cmake'
+make[1]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build/cmake'
+make[1]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build'
+make[2]: Entering directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/share/ucx/perftest'
+ /usr/bin/mkdir -p '/srv/nova/home/pp2026/pp26s108/ucx-pp/lib/pkgconfig'
+ /usr/bin/install -c -m 644 ../contrib/ucx_perftest_config/msg_pow2 ../contrib/ucx_perftest_config/msg_pow2_large ../contrib/ucx_perftest_config/README ../contrib/ucx_perftest_config/test_types_uct ../contrib/ucx_perftest_config/test_types_ucp ../contrib/ucx_perftest_config/test_types_ucp_rma ../contrib/ucx_perftest_config/test_types_ucp_amo ../contrib/ucx_perftest_config/transports '/srv/nova/home/pp2026/pp26s108/ucx-pp/share/ucx/perftest'
+ /usr/bin/install -c -m 644 ucx.pc '/srv/nova/home/pp2026/pp26s108/ucx-pp/lib/pkgconfig'
+make[2]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build'
+make[1]: Leaving directory '/srv/nova/home/pp2026/pp26s108/PP_HW5/UCX-lsalab/build'

@@ -1,0 +1,12 @@
+Looking for Makefile: [33mNot Found[0m
+Using fallback: /srv/nova/projects/courses/pp2026/opt/xjudge/.runners/pp26/ucx/Makefile: [32mOK[0m
+Running: /usr/bin/make -C /srv/nova/home/pp2026/pp26s108/.judge/.judge-3294728812 ucx
+make: Entering directory '/srv/nova/home/pp2026/pp26s108/.judge/.judge-3294728812'
+/usr/bin/touch ucx
+/usr/bin/chmod +x ucx
+make: Leaving directory '/srv/nova/home/pp2026/pp26s108/.judge/.judge-3294728812'
+         hello    0.33   [32maccepted[0m
+      sendrecv    0.35   [32maccepted[0m
+sendrecv_2node    0.32   [32maccepted[0m
+Removing temporary directory /srv/nova/home/pp2026/pp26s108/.judge/.judge-3294728812
+Scoreboard: not updating {3 0.95} -x-> {3 1.01}

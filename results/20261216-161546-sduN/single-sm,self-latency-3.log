@@ -1,0 +1,34 @@
+UCX_TLS=sm,self
+0x5b3ce5b4b930 self cfg#0 tag(self/memory cma/memory)
+UCX_TLS=sm,self
+0x6224a7a52950 self cfg#0 tag(self/memory cma/memory)
+UCX_TLS=sm,self
+0x5b3ce5b4b930 intra-node cfg#1 tag(sysv/memory cma/memory)
+UCX_TLS=sm,self
+0x6224a7a52950 intra-node cfg#1 tag(sysv/memory cma/memory)
+# OSU MPI Latency Test v5.3
+# Size          Latency (us)
+0                       0.10
+1                       0.10
+2                       0.10
+4                       0.10
+8                       0.10
+16                      0.11
+32                      0.11
+64                      0.12
+128                     0.14
+256                     0.15
+512                     0.17
+1024                    0.20
+2048                    0.20
+4096                    0.33
+8192                    0.53
+16384                   0.80
+32768                   1.30
+65536                   2.15
+131072                  3.89
+262144                  6.37
+524288                 14.13
+1048576                31.02
+2097152                67.44
+4194304               233.58

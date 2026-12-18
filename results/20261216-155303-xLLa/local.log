@@ -1,0 +1,10 @@
+UCX_TLS=all
+0x601c42077580 self cfg#0 tag(self/memory cma/memory)
+UCX_TLS=all
+0x5aa18c8d4550 self cfg#0 tag(self/memory cma/memory)
+UCX_TLS=all
+0x601c42077580 intra-node cfg#1 tag(sysv/memory cma/memory)
+UCX_TLS=all
+0x5aa18c8d4550 intra-node cfg#1 tag(sysv/memory cma/memory)
+Process 0 sent message 'Hello from rank 0' to process 1
+Process 1 received message 'Hello from rank 0' from process 0

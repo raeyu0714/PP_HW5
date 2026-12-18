@@ -1,0 +1,3 @@
+UCX_TLS=tcp
+0x628634448120 self cfg#0 tag(tcp/enp100s0)
+Hello world from processor nova-c01, rank 0 out of 1 processors

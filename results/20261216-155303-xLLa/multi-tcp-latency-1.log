@@ -1,0 +1,34 @@
+UCX_TLS=tcp
+0x5da81de8f040 self cfg#0 tag(tcp/enp100s0)
+UCX_TLS=tcp
+0x6483a99f80c0 self cfg#0 tag(tcp/enp100s0)
+# OSU MPI Latency Test v5.3
+# Size          Latency (us)
+UCX_TLS=tcp
+0x5da81de8f040 inter-node cfg#1 tag(tcp/enp100s0)
+UCX_TLS=tcp
+0x6483a99f80c0 inter-node cfg#1 tag(tcp/enp100s0)
+0                      23.01
+1                      23.08
+2                      23.08
+4                      23.11
+8                      23.31
+16                     23.36
+32                     23.49
+64                     23.74
+128                    24.39
+256                    25.72
+512                    31.62
+1024                   36.89
+2048                   48.37
+4096                   50.02
+8192                   72.17
+16384                  94.41
+32768                 158.17
+65536                 266.83
+131072                490.73
+262144               1022.22
+524288               1924.12
+1048576              3703.88
+2097152              7269.39
+4194304             14408.75

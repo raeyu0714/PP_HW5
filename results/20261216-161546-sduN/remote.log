@@ -1,0 +1,8 @@
+UCX_TLS=all
+0x56b62e5b63f0 self cfg#0 tag(self/memory cma/memory)
+UCX_TLS=all
+0x5e795cd3b0b0 self cfg#0 tag(self/memory cma/memory)
+UCX_TLS=all
+0x56b62e5b63f0 inter-node cfg#1 tag(tcp/enp100s0)
+Process 0 sent message 'Hello from rank 0' to process 1
+Process 1 received message 'Hello from rank 0' from process 0

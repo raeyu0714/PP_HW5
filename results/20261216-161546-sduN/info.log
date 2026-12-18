@@ -1,0 +1,14 @@
+[1797437749.976319] [nova-c01:356950:0]     ucp_context.c:2121 UCX  WARN  UCP API version is incompatible: required >= 1.16, actual 1.15.0 (loaded from /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/libucp.so.0)
+[1797437749.978814] [nova-c01:356951:0]     ucp_context.c:2121 UCX  WARN  UCP API version is incompatible: required >= 1.16, actual 1.15.0 (loaded from /srv/nova/home/pp2026/pp26s108/ucx-pp/lib/libucp.so.0)
+[1797437749.980173] [nova-c01:356950:0]          parser.c:2052 UCX  INFO  UCX_* env variable: UCX_LOG_LEVEL=info
+[1797437749.983202] [nova-c01:356951:0]          parser.c:2052 UCX  INFO  UCX_* env variable: UCX_LOG_LEVEL=info
+UCX_TLS=all
+0x5a4fdb49ad50 self cfg#0 tag(self/memory cma/memory)
+UCX_TLS=all
+0x60d6e32d2d20 self cfg#0 tag(self/memory cma/memory)
+UCX_TLS=all
+0x5a4fdb49ad50 intra-node cfg#1 tag(sysv/memory cma/memory)
+UCX_TLS=all
+0x60d6e32d2d20 intra-node cfg#1 tag(sysv/memory cma/memory)
+Hello world from processor nova-c01, rank 0 out of 2 processors
+Hello world from processor nova-c01, rank 1 out of 2 processors
